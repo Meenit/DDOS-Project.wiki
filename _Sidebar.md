@@ -1,1 +1,1 @@
-Have questions? Ask me a question a Twitter: twitter.com/theMeenit
+Have questions? Ask me a question a Twitter: [@theMeenit](https://www.twitter.com/theMeenit)
